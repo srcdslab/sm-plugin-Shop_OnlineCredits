@@ -3,7 +3,7 @@
 
 #pragma newdecls required
 
-#define PLUGIN_VERSION "1.5.4"
+#define PLUGIN_VERSION "1.5.5"
 
 bool canUseGold;
 
